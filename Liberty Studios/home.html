@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberty Electronics</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+    /* Navbar */
+    .navbar{
+        background-color: white;
+    }
+
+    /* Logo sizes */
+    .logo-nav{
+        height: 70px;
+        margin-right: 10px;
+    }
+
+    .logo-footer{
+        height: 80px;
+        margin-bottom: 10px;
+    }
+
+    /* Brand text */
+    .brand-name{
+        font-size: 22px;
+        font-weight: 600;
+        color: black;
+    }
+
+    /* Carousel images */
+    .carousel img{
+        height: 450px;
+        object-fit: cover;
+    }
+
+    /* Brand cards */
+    .brand-img{
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .brand-card{
+        transition: 0.3s;
+    }
+
+    .brand-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* Footer */
+    .footer{
+        background-color: black;
+        color: #ffffff;
+        padding: 40px 0 20px;
+    }
+
+    .footer h5{
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    .footer a{
+        color: #ffffff;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .footer a:hover{
+        text-decoration: underline;
+    }
+
+    .footer-bottom{
+        border-top: 1px solid rgba(255,255,255,0.3);
+        margin-top: 20px;
+        padding-top: 15px;
+        font-size: 14px;
+        text-align: center;
+    }
+    
+</style>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="/images/ChatGPT Image Jan 1, 2026, 06_24_13 AM.png" class="logo-nav" alt="Logo">
+            <span class="brand-name">Liberty Electronics</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Compare</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Products</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- SLIDER -->
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="/images/slider1.jpg" class="d-block w-100" alt="">
+        </div>
+
+        <div class="carousel-item">
+            <img src="/images/slider2.avif" class="d-block w-100" alt="">
+        </div>
+
+        <div class="carousel-item">
+            <img src="/images/pexels-zeleboba-28657040.jpg" class="d-block w-100" alt="">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- BRANDS SECTION -->
+<div class="container my-5">
+
+    <h2 class="text-center mb-4">Brands</h2>
+
+    <div class="row justify-content-center g-4">
+
+        <!-- Samsung -->
+        <div class="col-md-5 col-lg-4">
+            <div class="card brand-card text-center h-100">
+                <img src="/images/256_144_2.png"
+                     class="card-img-top brand-img" alt="Samsung">
+                <div class="card-body">
+                    <h5 class="card-title">Samsung</h5>
+                    <p class="card-text">Premium Android smartphones</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Infinix -->
+        <div class="col-md-5 col-lg-4">
+            <div class="card brand-card text-center h-100">
+                <img src="/images/Infinix-Logo-Vector-scaled.jpg"
+                     class="card-img-top brand-img" alt="Infinix">
+                <div class="card-body">
+                    <h5 class="card-title">Infinix</h5>
+                    <p class="card-text">Affordable smart devices</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Cards Sections -->
+<section>
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Latest News</h2>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Card 1 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Vivo X300 Ultra Tipped with BOE 6.82-inch Display & No Action Button on the Side</h5>
+                    <p class="card-text">Vivo's latest X300 Ultra tipped with a huge 6.82-inch display and no side action button...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in2.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Samsung Galaxy S26 and S26 Ultra Dummy Units Leak, Revealing Real-World Design</h5>
+                    <p class="card-text">Samsung's Galaxy S26 and S26 Ultra dummy units have leaked, revealing their actual design...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in3.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Honor Power 2 Teaser Dropped with IP68, IP69, and IP69K Ratings</h5>
+                    <p class="card-text">Honor Power 2 teaser dropped with IP68, IP69, and IP69K ratings as launch begins...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in4.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Galaxy S26 Ultra Camera Leak Suggests Meaningful Upgrades</h5>
+                    <p class="card-text">The Galaxy S26 Ultra's camera upgrades are expected to provide meaningful improvements...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in5.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Xiaomi 17 Series Rumored to Expand Beyond Four Models</h5>
+                    <p class="card-text">Xiaomi 17 series rumored to expand beyond the four initial models, according to sources...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col">
+            <div class="card">
+                <img src="/images/in6.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Realme 16 Pro Plus Chipset and Key Details Confirmed</h5>
+                    <p class="card-text">Realme 16 Pro Plus chipset and key details confirmed ahead of launch...</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+</section>
+<!-- Footer... -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+
+            <!-- Brand Info -->
+            <div class="col-md-4 mb-3">
+                <img src="/images/ChatGPT Image Jan 1, 2026, 06_24_13 AM.png" class="logo-footer" alt="">
+                <h5>Liberty Electronics</h5>
+                <p>
+                    Your trusted destination for latest smartphones  
+                    and electronic devices.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Brands</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact Us</h5>
+                <p>Email: info@libertyelectronics.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Location: Pakistan</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Liberty Electronics. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
